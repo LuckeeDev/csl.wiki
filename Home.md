@@ -1,1 +1,1 @@
-Welcome to the csl wiki!
+You can find the docs for the CSL project here: https://docs.cslussana.com.
